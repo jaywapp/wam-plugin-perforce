@@ -1,5 +1,8 @@
 # WAM Perforce Plugin
 
+> [!NOTE]
+> 이 저장소는 더 이상 관리하지 않습니다. 내용은 그대로 볼 수 있지만, 수정이나 새 버전은 나오지 않습니다. (2026-12-28)
+
 WAM의 첫 번째 공식 플러그인. Perforce의 구조(Depot·Stream·Workspace·Changelist)를
 WAM 캔버스의 노드와 관계로 표현합니다.
 
